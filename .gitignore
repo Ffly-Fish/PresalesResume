@@ -1,0 +1,38 @@
+# Local source materials and private documents
+/新增素材/
+/联通文件/
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.zip
+*.7z
+*.rar
+*.pdf
+!/范方宇_工业互联网售前解决方案.pdf
+
+# Unused image sets from previous versions
+/assets/photo/历史工作证明/
+/assets/photo/work/*/*-field-*
+/assets/photo/work/*/*-ip-*
+/assets/photo/work/*/*-factory.jpg
+/assets/photo/work/*/*-visit.jpg
+/assets/photo/work/*/*-warehouse.jpg
+
+# Local configuration, editor files and generated previews
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
+*.tmp
+*.bak
+*.log
+node_modules/
+.cache/
+tmp/
