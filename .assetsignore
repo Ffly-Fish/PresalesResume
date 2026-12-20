@@ -1,0 +1,14 @@
+# Only serve the site, its media and the downloadable resume.
+/*
+!/index.html
+!/site.js
+!/portfolio.js
+!/style.css
+!/assets/
+!/范方宇_工业互联网售前解决方案.pdf
+/assets/photo/历史工作证明/
+/assets/photo/work/*/*-field-*
+/assets/photo/work/*/*-ip-*
+/assets/photo/work/*/*-factory.jpg
+/assets/photo/work/*/*-visit.jpg
+/assets/photo/work/*/*-warehouse.jpg
