@@ -293,6 +293,16 @@ summary{font-weight:600;cursor:pointer;font-size:18px}
 .history>div>b small{display:block;margin-top:5px}.history p>b{color:var(--navy)}
 @media(max-width:680px){.reference a{flex-basis:100%}}
 
-.history .unity-link{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 14px;margin-top:12px;background:#edf5ff;padding:10px 14px;border-radius:7px;font-size:14px}
+.unity-link{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 14px;margin-top:12px;background:#edf5ff;padding:10px 14px;border-radius:7px;font-size:14px}
 .unity-link b{color:var(--navy)}
 .unity-link:hover span{text-decoration:underline}
+
+#skills{border-top:1px solid var(--line)}
+.skill-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:28px 0 18px}
+.skill-grid article{border:1px solid var(--line);border-radius:14px;padding:22px}
+.skill-grid h3{font-size:20px}
+.skill-grid small{color:var(--blue);font-size:14px}
+.skill-grid p{font-size:15px;color:#334d69;margin-top:14px}
+.skill-grid p+p{border-top:1px solid var(--line);padding-top:14px}
+.skill-grid b{color:var(--navy)}
+@media(max-width:920px){.skill-grid{grid-template-columns:1fr;gap:12px}.skill-grid article{padding:18px}}

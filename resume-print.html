@@ -6,20 +6,20 @@
 <style>
 @page{size:A4;margin:0}
 *{box-sizing:border-box;margin:0}
-body{font:9.5pt/1.50 "Microsoft YaHei",sans-serif;color:#273d54;print-color-adjust:exact;-webkit-print-color-adjust:exact}
-main{width:210mm;min-height:297mm;padding:10mm 15mm 9mm;border-top:2.2mm solid #153e68}
+body{font:9.5pt/1.42 "Microsoft YaHei",sans-serif;color:#273d54;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+main{width:210mm;min-height:297mm;padding:7mm 15mm 6mm;display:flex;flex-direction:column;border-top:2.2mm solid #153e68}
 header,section>div,.title{display:flex;align-items:center;justify-content:space-between;gap:4mm}
 img{width:26mm;height:32.5mm;border-radius:1.5mm}
 h1,h2,h3,b{color:#0a3059}
 h1{font-size:25pt;letter-spacing:.1em;line-height:1.3}
 h1 span{font-size:13pt;letter-spacing:0;margin-left:6mm;color:#1e5c99}
 a{color:inherit;text-decoration:none}
-header p{margin-top:2mm;font-size:9.6pt}
-.stats{display:flex;background:#edf5ff;padding:2.4mm 0;margin:3.6mm 0 3mm;text-align:center}
+header p{margin-top:1.6mm;font-size:9.6pt}
+.stats{display:flex;background:#edf5ff;padding:2.4mm 0;margin:2mm 0 2mm;text-align:center}
 .stats div{flex:1;font-size:9.2pt}
 .stats div+div{border-left:1px solid #bdcee1}
 .stats b{margin-right:2.5mm;font-size:14pt}
-section{margin-top:3mm}
+section{margin-top:2mm}
 h2{display:flex;align-items:center;gap:3mm;font-size:12pt;margin-bottom:1.6mm}
 h2:after{content:"";height:1px;background:#c1d4e7;flex:1}
 h2:before{content:"";height:4mm;width:1mm;background:#1d64a3}
@@ -28,20 +28,27 @@ time{font-size:9pt;color:#42688d}
 ul{padding-left:4.6mm}
 li{margin-top:1.3mm}
 li::marker{color:#2875ae}
-section p{margin-top:1.2mm}
-.item{margin-top:2mm}
+section p{margin-top:.9mm}
+.item{margin-top:1.6mm}
 .item b{font-size:9.4pt;color:#21629e}
 .item p{margin-top:0}
 .note{font-size:9pt;color:#51677c}
 .reference{display:flex;align-items:center;flex-wrap:wrap;gap:5px 12px}.reference a{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;color:#165fa8;font-weight:600}
 .unity-link{display:flex;justify-content:space-between;color:#165fa8;background:#edf5ff;padding:.6mm 2mm;margin-top:1mm;font-size:9pt}
+header>div{flex:1}
+.qr{display:grid;justify-items:center;color:#153e68;font-size:8pt;font-weight:600}
+.qr span:last-child{font-size:7.5pt;font-weight:400;color:#355a7e}.qr img{width:24mm;height:24mm;border-radius:0;image-rendering:pixelated}
+footer{padding-top:2.5mm;margin-top:auto}
+footer a{display:flex;justify-content:space-between;align-items:center;background:#10385e;color:white;border-radius:1.5mm;padding:2.2mm 4mm;font-size:9pt}
+footer strong{font-size:10pt;letter-spacing:.03em}
 </style></head>
 <body><main>
 <header><div><h1>范方宇<span>工业互联网售前技术支持</span></h1>
-<p>26 岁　·　江苏南通　·　本科　·　在职中<br><a href="tel:13951866807">139-5186-6807</a>　　 <a href="mailto:1542529487@qq.com">1542529487@qq.com</a>　　<a href="https://fanfangyu.cn/">fanfangyu.cn</a></p></div>
+<p>26 岁　·　江苏南通　·　本科　·　在职中<br><a href="tel:13951866807">139-5186-6807</a>　　 <a href="mailto:1542529487@qq.com">1542529487@qq.com</a></p></div>
+<a class="qr" href="https://fanfangyu.cn/"><img alt="售前简历二维码" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYwAAAGMAQAAAADhQqjnAAACYklEQVR4nO2ca27sIAyFzVH+kx3c/S+rO4AVUBkDbdKoGle6mYSco2pCA5+GhwXG0IYiTmV4CREiXsFNCBGv4CaEiFdwE0LEK7gJIeIV3IQQ8QpuQiZEwtAqkvUpORxk3aEtHsFVuorIX3ssFtNIh7Va17rNUrGTvYKbkDmR0Gcqm8TUqtI+6y5teVl4vSiRv/bYcvAuphBLWykPBP+3gMiDe2w5eFc9MVsaw53aAiIXt7EyUjE1M8ttgdzGaXFKxUBkNhvLmxlL18qxYm6z5LptAZEr21g5XCtzKPtJTDiUcsa4YCJEWlwidlPqkQrdVMbD9zilYiAy4TwWUzBPLLaYhZlXyeuY067dFhC5+r4y19h+nbhCNTDzw8wr01+b7XEovcKzEdmtlZYe2pVRca2cZ/RxJlI+dAYrSey8chxZmldm50pvqZhHcJWuInLeWhl6YL87ZkXyqtaliVD0p3plKo6LV3g2soxUqc6YBcQ0bV5ZdfW7Y5ZOrBiITOjzx/L9CMmcfJ3HLPL/dYKJUyoGIhP6/LHHxERK6u9Nlmuizz/P6OMURMoP6dtuaWZam2Lpsm0Bkbvcgy3V7dI95r8aK6vXFHkPtgviFp6NLO3ZY/uh7jGHS/Z1cNnvYMh12wIid7kHK7ldsbYQmX7WENm7Kvay8HpRIm++oyg6d7UbFxolS2FzvQenVAxEJu+x3P5AyTabY795y7b8JvyaS+R/3YMt/VN9sx+5wnFxC89Glvb8thru7ap6++EGbQGRS/ZY4P9UcQpeQIi4BSJOwQsIEbdAxCl4ASHiFog4ddke+wQeQBNqRqUoBQAAAABJRU5ErkJggg=="><span>扫码看售前实战</span><span>客户走访 · 方案设计 · 业务全景</span></a>
 <img src="assets/photo/profile/portrait-640.jpg" alt="范方宇"></header>
 <div class="stats"><div><b>100+</b>累计洽谈企业</div><div><b>50+</b>促成项目签约</div><div><b>20+</b>场景业务设计</div></div>
-<p>近两年中国联通工业互联网售前技术支持经验，服务船舶海工、半导体、纺织、机械装备等行业。负责现场调研、智改数转诊断、解决方案汇报、联合踏勘与报价支撑，推动多个百万元级项目达成合作。</p>
+<p>近两年中国联通工业互联网售前技术支持经验，服务船舶海工、半导体、纺织及机械装备企业，推动多个百万元级项目达成合作。具备独立开发与 AI 应用经验，可将客户需求转化为交互原型。</p>
 <section><h2>售前工作经历</h2>
 <div><h3>中国联通南通市分公司　·　工业互联网部　售前技术支持</h3><time>2023.07 — 2025.03</time></div>
 <ul>
@@ -51,22 +58,28 @@ section p{margin-top:1.2mm}
 <li><b>业务培训</b>　为区县客户经理培训工商业储能业务与星级上云政策，讲解客户筛选、用电评估和申报条件。</li>
 </ul><p class="reference"><b>证明人</b><span>南通联通“工互”部主任 · 印盛</span><a href="tel:15651301948"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4q0 3-5 2A19 19 0 0 1 3 8Q2 3 5 3Z"/></svg>156 5130 1948</a></p></section>
 <section><h2>代表案例</h2>
-<div class="item"><h3>启东中远海运海洋工程有限公司</h3><b>智慧焊接 · 试点建议获认可</b></div>
-<p>针对厂区约两千台焊机的用气管理需求，提出通过传感器监测用气量、自动调节阀门。客户同意先选两台焊机试用，再根据实际节气效果评估推广范围。</p>
 <div class="item"><h3>江苏康耐特光学有限公司</h3><b>智能仓储 · 试点范围沟通</b></div>
 <p>梳理定制镜片在七个仓库中的盘点和库位核对问题，结合已有的扫码系统及同业案例，建议先选取局部库区验证出入库管理方式，获得客户认可。</p>
+<div class="item"><h3>南通中集太平洋海洋工程有限公司</h3><b>工商业储能 · 售前评估方案</b></div>
+<p>针对船厂峰谷用电差异，拟结合近 12 个月电费单与变压器日负荷曲线，测算低谷充电、高峰放电的节费空间，并对照电气一次接线图和厂区布置图核实接入点与设备选址。</p>
 <div class="item"><h3>广东鸿图南通压铸有限公司</h3><b>五星上云 · 申报服务洽谈</b></div>
 <p>首次走访明确合作意向后，邀请申报专家联合复访，向客户解读政策、核对申报条件并讨论合规要求。企业同意采用五星上云申报服务。</p>
 </section>
 <section><h2>荣誉与资质</h2>
-<p><b>第三届「光华杯」千兆光网应用创新大赛 · 创新方案专题赛优秀奖</b><br>作为团队负责人，带队以《江苏省首个规模化无人驾驶自动集卡项目》参赛，协调跨部门合作并现场演示方案。</p>
+<p><b>国家级赛事「光华杯」</b>　带队代表南通联通参赛，凭智慧港口方案获<b>创新方案专题赛优秀奖</b>。</p>
 <p><b>工业互联网技术（中级）</b>　工业和信息化部教育与考试中心</p>
-<p><b>江苏联通工业互联网月度支撑明星</b>　2024 年 4 月获省公司通报表扬</p></section>
+<p><b>江苏联通工业互联网月度支撑明星</b>　2024 年 4 月，因在全省工业互联网工作群<b>分享一线工作经验</b>，获省公司通报表扬。</p></section>
+<section><h2>专业技能</h2>
+<p><b>软件开发</b>　掌握 C#、Unity 与 Blender，能制作三维交互原型，熟悉网络通信与数据库基础。</p>
+<p><b>AI 应用</b>　使用 ChatGPT、Codex 与 Unity MCP 辅助编程和场景搭建，可辅助整理需求、编写方案。</p>
+<p><b>工业数字化</b>　熟悉 ERP、MES、WMS 的业务分工，能梳理从下单、领料到入库的数据流与接口需求。</p>
+</section>
 <section><h2>其他经历与教育背景</h2>
 <div><h3>安阳市跃界网络科技有限公司　·　Unity 游戏开发工程师</h3><time>2026.07 — 至今</time></div>
-<p>用 ChatGPT 生成美术素材，结合 Codex 与 Unity MCP 辅助开发。累计开发 100+ 款小游戏，<b>30+ 款</b>在抖音上线，单款日均广告收入约 60 元。</p><a class="unity-link" href="https://u3d.fanfangyu.cn/" target="_blank" rel="noopener"><b>Unity 3D 开发 · 在线简历与作品集</b><span>u3d.fanfangyu.cn ↗</span></a>
+<p>借助 AI 开发 <b>100+ 款</b>小游戏，<b>30+ 款</b>在抖音上线，单款日均广告收入约 60 元。</p><a class="unity-link" href="https://u3d.fanfangyu.cn/" target="_blank" rel="noopener"><b>Unity 3D 开发 · 在线简历与作品集</b><span>u3d.fanfangyu.cn ↗</span></a>
 <div class="item"><h3>自主学习与独立开发</h3><time>2025.03 — 2026.07</time></div>
-<p>掌握 C#、Unity、UGUI 和 Blender，独立完成三个项目，能制作三维交互演示。</p>
+<p>独立完成中国象棋对弈平台、第一人称射击游戏和管廊虚拟仿真系统。</p>
 <div class="item"><h3>南京财经大学　·　计算机科学与技术（本科）</h3><time>2019.09 — 2023.06</time></div>
 </section>
+<footer><a href="https://fanfangyu.cn/"><span>点击查看客户走访记录、售前流程与工业互联网业务全景</span><strong>fanfangyu.cn →</strong></a></footer>
 </main></body></html>
