@@ -102,4 +102,3 @@ const workScenes=[
  ['design','方案精修','png'],['presentation','对客宣讲'],['coaching','赋能一线']
 ];
 for(const scene of workScenes) proof(select('#wall'),...scene);
-if(location.protocol==='file:') select('#starNotice').hidden=false;

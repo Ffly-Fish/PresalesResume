@@ -36,3 +36,6 @@ Desktop.ini
 node_modules/
 .cache/
 tmp/
+
+# Public excerpt of the monthly award notice
+!/assets/monthly-star.pdf
